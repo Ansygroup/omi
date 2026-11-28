@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "source": "data/state.json",
+  "max": 3,
+  "entries": [
+    {
+      "generation": 26,
+      "at": "2026-11-28T19:08:06.568Z",
+      "file": "state.g26.json",
+      "sha256": "a8bb08b2101d2dc7a6a08c14c876259f6b72401de0dbbaa30ecacd9fb7db9a09",
+      "bytes": 674
+    },
+    {
+      "generation": 27,
+      "at": "2026-11-28T19:08:06.719Z",
+      "file": "state.g27.json",
+      "sha256": "f054ff03e2067372cf8ab24489b0eb6412d01e3f4a1e89616e8fc0a8054bab6f",
+      "bytes": 674
+    },
+    {
+      "generation": 28,
+      "at": "2026-11-28T19:08:12.864Z",
+      "file": "state.g28.json",
+      "sha256": "b9e1973dfbe7542378a7295f7ae5e0370d9f80fa6ee6215a50f0ea8fe8c7b967",
+      "bytes": 674
+    }
+  ]
+}

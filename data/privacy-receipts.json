@@ -1,0 +1,205 @@
+[
+  {
+    "id": "del_sweep_1a220d358cc",
+    "at": "2026-11-28T06:24:11.468Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:24:11.468Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220d420bb",
+    "at": "2026-11-28T06:25:02.651Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:25:02.651Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220dc5c4d",
+    "at": "2026-11-28T06:34:02.189Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:34:02.189Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220dc5cd1",
+    "at": "2026-11-28T06:34:02.321Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:34:02.321Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220e00612",
+    "at": "2026-11-28T06:38:02.258Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:38:02.258Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220e006ca",
+    "at": "2026-11-28T06:38:02.442Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:38:02.442Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220e5910d",
+    "at": "2026-11-28T06:44:05.517Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:44:05.517Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220e591df",
+    "at": "2026-11-28T06:44:05.727Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:44:05.727Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a220e5ab74",
+    "at": "2026-11-28T06:44:12.276Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T06:44:12.276Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a222fb4b6e",
+    "at": "2026-11-28T16:27:03.918Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:27:03.918Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a222fb4c12",
+    "at": "2026-11-28T16:27:04.082Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:27:04.082Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a22301cdcc",
+    "at": "2026-11-28T16:34:10.508Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:34:10.508Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a22301ce59",
+    "at": "2026-11-28T16:34:10.649Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:34:10.649Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a22301df03",
+    "at": "2026-11-28T16:34:14.915Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:34:14.915Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2230ac171",
+    "at": "2026-11-28T16:43:57.169Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:43:57.169Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2230ac209",
+    "at": "2026-11-28T16:43:57.321Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:43:57.321Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2230ce8cf",
+    "at": "2026-11-28T16:46:18.319Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:46:18.319Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2230ce9c3",
+    "at": "2026-11-28T16:46:18.563Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:46:18.563Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2230cfc44",
+    "at": "2026-11-28T16:46:23.300Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T16:46:23.300Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234a53fb",
+    "at": "2026-11-28T17:53:23.451Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:53:23.451Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234a54d9",
+    "at": "2026-11-28T17:53:23.673Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:53:23.673Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234ca2a0",
+    "at": "2026-11-28T17:55:54.656Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:55:54.656Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234ca34c",
+    "at": "2026-11-28T17:55:54.828Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:55:54.828Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234e57ae",
+    "at": "2026-11-28T17:57:46.542Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:57:46.542Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234e5842",
+    "at": "2026-11-28T17:57:46.690Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:57:46.690Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2234e6cd9",
+    "at": "2026-11-28T17:57:51.961Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T17:57:51.961Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2239115e6",
+    "at": "2026-11-28T19:10:40.614Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T19:10:40.614Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a2239116b1",
+    "at": "2026-11-28T19:10:40.817Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T19:10:40.817Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  },
+  {
+    "id": "del_sweep_1a223912e67",
+    "at": "2026-11-28T19:10:46.887Z",
+    "scope": "memory",
+    "targetId": "sweep:2026-11-28T19:10:46.887Z",
+    "reason": "retention-sweep notes=0 receipts=0"
+  }
+]

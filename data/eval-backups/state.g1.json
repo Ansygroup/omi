@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "savedAt": "2026-11-28T06:21:37.456Z",
+  "memory": [],
+  "routines": [
+    {
+      "name": "eval watch",
+      "prompt": "check price",
+      "intervalMs": 1000,
+      "id": "a0ce7f993a64",
+      "createdAt": "2026-11-28T06:22:09.438Z",
+      "nextAt": "2026-11-28T06:22:34.441Z",
+      "enabled": true,
+      "runs": 1,
+      "lastRunAt": "2026-11-28T06:22:33.441Z"
+    }
+  ],
+  "cards": [
+    {
+      "actor": "owner-agent",
+      "tier": "stranger",
+      "prompt": "hello",
+      "goal": "chat",
+      "id": "8f683822b134",
+      "at": "2026-11-28T06:21:49.435Z",
+      "status": "approved",
+      "decidedAt": "2026-11-28T06:21:59.436Z"
+    }
+  ]
+}

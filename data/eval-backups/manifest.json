@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "source": "data/state.json",
+  "max": 3,
+  "entries": [
+    {
+      "generation": 1,
+      "at": "2026-11-28T06:21:37.457Z",
+      "file": "state.g1.json",
+      "sha256": "621ebf61104074f8735088b68b9f5ca2d1389172ad2f2d13d5fb44b0fa4ba59b",
+      "bytes": 674
+    }
+  ]
+}
