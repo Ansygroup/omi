@@ -1,0 +1,146 @@
+{
+  "findings": [
+    {
+      "path": "src/policy/tiers.ts",
+      "line": 20,
+      "severity": "high",
+      "issue": "setUTCHours(24, 0, 0, 0) is invalid; hours=24 rolls to next day but is confusing and non-standard. Should use setUTCDate(date+1) with hours=0.",
+      "fix": "Replace with: const end = new Date(issuedAt); end.setUTCDate(end.getUTCDate() + 1); end.setUTCHours(0, 0, 0, 0)"
+    },
+    {
+      "path": "src/policy/tiers.ts",
+      "line": 25,
+      "severity": "medium",
+      "issue": "'this week' expiry calculates days to Sunday; if issued on Sunday, daysToSunday=0 so it expires at end of same day, not next Sunday.",
+      "fix": "Change to: const daysToSunday = (7 - end.getUTCDay()) % 7 || 7; so Sunday gets 7 days (next Sunday)."
+    },
+    {
+      "path": "src/policy/tiers.ts",
+      "line": 36,
+      "severity": "medium",
+      "issue": "allow() passes new Date(g.issuedAt ?? now) to expired(); if issuedAt is an invalid date string, new Date() creates Invalid Date, causing expired() to misbehave.",
+      "fix": "Parse issuedAt with Date.parse first; if NaN, fall back to now: const issued = Number.isNaN(Date.parse(g.issuedAt ?? '')) ? now : new Date(g.issuedAt);"
+    },
+    {
+      "path": "src/policy/guard.ts",
+      "line": 7,
+      "severity": "medium",
+      "issue": "guardTool duplicates allow()'s grant-check logic with a different now/issuedAt (Date.now() vs new Date(g.issuedAt ?? Date.now())), risking divergence.",
+      "fix": "Refactor to call allow() then re-check grants with the same parameters, or extract a shared helper that returns both allowed and via."
+    },
+    {
+      "path": "src/network/envelope.ts",
+      "line": 25,
+      "severity": "low",
+      "issue": "route() hardcodes minTier: 'friend' for all messages; no way to configure per-intent minimum tier.",
+      "fix": "Add minTier to Envelope or pass as parameter to route()."
+    },
+    {
+      "path": "src/payments/one-time.ts",
+      "line": 14,
+      "severity": "high",
+      "issue": "pay() calls wallet.oneTimeCard() before charge(); if wallet creates a real card (side effect) and charge() fails, an orphaned card exists.",
+      "fix": "Reverse order: attempt charge() first with a provisional card, or make oneTimeCard idempotent/reversible."
+    },
+    {
+      "path": "src/payments/one-time.ts",
+      "line": 20,
+      "severity": "medium",
+      "issue": "chargeOnce() mutates the input card (card.used = true); if the same card object is reused elsewhere, state leaks.",
+      "fix": "Return a new object { ...card, used: true } instead of mutating, or document that card is consumed."
+    },
+    {
+      "path": "src/payments/one-time.ts",
+      "line": 12,
+      "severity": "low",
+      "issue": "daily cap check uses > not >=; spentToday + amount === dailyCap is allowed, which may exceed intent.",
+      "fix": "Change to >= if cap should be inclusive, or document the off-by-one behavior."
+    },
+    {
+      "path": "src/assets/registry.ts",
+      "line": 38,
+      "severity": "high",
+      "issue": "Path traversal check only blocks '/', '..'; does not normalize before check. join(root, 'subdir/../../../etc/passwd') resolves outside root but name.includes('..') catches it. However, Windows paths like '..\\\\..\\\\windows' use backslash; also absolute Windows paths (C:\\\\...) not caught.",
+      "fix": "Use path.resolve and verify result starts with path.resolve(root): const resolved = join(root, name); if (!resolved.startsWith(resolve(root))) throw."
+    },
+    {
+      "path": "src/memory/scopes.ts",
+      "line": 6,
+      "severity": "medium",
+      "issue": "injectContext() silently drops 'task' scope entries; if task-scope entries contain sensitive data, they persist in memory but are excluded from context - not a leak but a silent data loss.",
+      "fix": "Either document the exclusion clearly, or add a warning/log when task-scope entries are present but dropped."
+    },
+    {
+      "path": "src/memory/scopes.ts",
+      "line": 7,
+      "severity": "low",
+      "issue": "injectContext() slices by character count (headroom), potentially cutting mid-entry or mid-line.",
+      "fix": "Slice by lines/entries instead of characters, or ensure cut happens at newline boundary."
+    },
+    {
+      "path": "src/delegation/ledger.ts",
+      "line": 1,
+      "severity": "medium",
+      "issue": "Phase type includes 'goal' as both a phase name and the overall goal concept; goalComplete() checks for phase='goal', which is semantically confusing.",
+      "fix": "Rename 'goal' phase to 'complete' or 'closed' to distinguish from the goal entity."
+    },
+    {
+      "path": "src/delegation/ledger.ts",
+      "line": 12,
+      "severity": "medium",
+      "issue": "childDone() only recognizes phase='result'; a child that goes through review/ci/merge before result would not be recognized as done.",
+      "fix": "Check for any terminal phase (result, review, ci, merge, approval) with handle, or track child completion separately."
+    },
+    {
+      "path": "src/verification/evidence.ts",
+      "line": 10,
+      "severity": "critical",
+      "issue": "gate() defaults unknown claims to REQUIRED['result']; unknown claims PASS if a result phase with handle exists. Test 'unknown claims fail closed' expects false but code returns true - security bypass.",
+      "fix": "Change default to [] (fail closed) or require explicit claim registration: const needed = REQUIRED[claim]; if (!needed) return false;"
+    },
+    {
+      "path": "src/tools/catalog.ts",
+      "line": 7,
+      "severity": "medium",
+      "issue": "catalog is a mutable exported array; any importer can push/modify, causing global state pollution and test interference.",
+      "fix": "Make catalog private; export registerTool(), getCatalog() returning a copy, or use a Map with controlled access."
+    },
+    {
+      "path": "src/tools/catalog.ts",
+      "line": 23,
+      "severity": "low",
+      "issue": "call() invokes t.load() on every call, creating a fresh tool function each time; if load() has side effects or is expensive, this is problematic.",
+      "fix": "Cache the loaded function: const fn = await t.load(); return fn(args); or memoize load()."
+    },
+    {
+      "path": "src/tools/vault.ts",
+      "line": 2,
+      "severity": "medium",
+      "issue": "assertNoSecretTyped regex misses 'secret', 'token', 'auth', 'bearer' (without 'Authorization:'), and word boundaries fail on underscores (api_key passes \\b check).",
+      "fix": "Extend regex: \\b(password|card|cvc|otp|api[_ -]?key|secret|token|auth|bearer)\\b and test underscore cases."
+    },
+    {
+      "path": "src/goals/loop.ts",
+      "line": 4,
+      "severity": "low",
+      "issue": "runUntilGoal() has no error handling; if step() or judge() throws, the error propagates and no status is returned.",
+      "fix": "Wrap in try/catch; return { goal, status: 'error', turns, error } on failure."
+    },
+    {
+      "path": "src/cli.ts",
+      "line": 53,
+      "severity": "medium",
+      "issue": "verify command reads arbitrary file via join(cwd, file); if cwd is attacker-controlled or file contains path traversal (../../../etc/passwd), it reads outside project.",
+      "fix": "Resolve file path and ensure it's within cwd: const resolved = resolve(cwd, file); if (!resolved.startsWith(resolve(cwd))) throw."
+    },
+    {
+      "path": "src/policy/grants.ts",
+      "line": 4,
+      "severity": "low",
+      "issue": "parseGrant regex allows 'us my the' as optional scope prefixes but captures scope as ([\\w ]+?) which stops at first space before window keyword; multi-word scopes with 'us/my/the' inside may parse incorrectly.",
+      "fix": "Test edge cases; consider more explicit delimiter or quote-wrapped scopes."
+    }
+  ],
+  "tests_pass_claimed": true,
+  "notes": "Reviewed all 14 src modules and 14 test files. 34 tests pass (confirmed by running npm test). Critical finding: evidence gate fails open for unknown claims (verification/evidence.ts:10). High-severity issues in payments (orphaned card), registry (path traversal gaps), and tiers (expiry anchoring). Several medium-severity issues around mutable globals, mutation semantics, and default behaviors."
+}

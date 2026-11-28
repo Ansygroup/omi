@@ -1,0 +1,19 @@
+{
+  "name": "openmaus-instinct",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "OMI: OpenMausBot x open-instinct x Hermes patterns",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "node --test test/*.test.ts",
+    "cli": "node src/cli.ts",
+    "demo": "node src/cli.ts demo",
+    "serve": "node src/cli.ts serve",
+    "probe": "node src/cli.ts probe",
+    "eval": "node src/cli.ts eval",
+    "verify": "bash scripts/verify.sh"
+  },
+  "engines": { "node": ">=22.6" },
+  "license": "Apache-2.0"
+}

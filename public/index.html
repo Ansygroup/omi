@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>OMI Chat</title>
+<link rel="stylesheet" href="/app.css">
+</head><body><h1>OMI — محلي، بلا أسرار</h1>
+<div id="log"></div>
+<div id="routines" class="approval"></div>
+<div id="memory" class="approval"></div>
+<div id="telemetry" class="approval"></div>
+<div id="audit" class="approval"><button id="audit-save">حفظ التدقيق</button><span id="audit-status"></span></div>
+<div id="report" class="approval"><button id="report-show">تقرير القبول</button><span id="report-status"></span></div>
+<div id="toolchain" class="approval"><button id="tc-check">فحص Rust</button><span id="tc-status"></span></div>
+<div id="api" class="approval"></div>
+<div id="channels" class="approval"><input id="ch-name" placeholder="اسم القناة"><button id="ch-add">إضافة قناة</button><input id="ch-text" placeholder="رسالة"><button id="ch-send">إرسال</button><span id="ch-status"></span></div>
+<div id="onboard" class="approval"><input id="on-name" placeholder="اسم المالك"><input id="on-pref" placeholder="تفضيل اختياري"><button id="on-submit">إتمام الإعداد</button><span id="on-status"></span></div>
+<div id="bots" class="approval"></div>
+<div id="state" class="approval"><button id="state-save">حفظ الحالة</button><button id="state-load">استعادة الحالة</button></div>
+<div id="team" class="approval"><textarea id="team-md" rows="4" cols="70" placeholder="OMI team markdown"></textarea><button id="team-import">استيراد</button></div>
+<div style="margin-top:1rem"><input id="text" size="60" placeholder="اكتب مهمة...">
+<button id="send">أرسل</button></div>
+<script src="/app.js"></script></body></html>

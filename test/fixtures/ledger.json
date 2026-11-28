@@ -1,0 +1,5 @@
+[
+  { "goal": "demo", "phase": "dispatch", "actor": "parent", "at": "2026-11-27T00:00:00Z", "handle": "d1" },
+  { "goal": "demo", "phase": "result", "actor": "child", "at": "2026-11-27T00:01:00Z", "handle": "r1" },
+  { "goal": "demo", "phase": "approval", "actor": "owner", "at": "2026-11-27T00:02:00Z", "handle": "a1" }
+]

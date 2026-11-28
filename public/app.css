@@ -1,0 +1,5 @@
+body{font-family:Tahoma,sans-serif;background:#101014;color:#eee;margin:0;padding:2rem}
+#log{border:1px solid #333;height:60vh;overflow:auto;padding:1rem;border-radius:8px}
+.msg{margin:.5rem 0;padding:.5rem;border-radius:6px;background:#1d1d24}
+.user{background:#243447}.approval{border:1px solid #ff91ac;padding:.5rem;border-radius:6px;margin:.5rem 0}
+input,button{padding:.6rem;border-radius:6px;border:1px solid #444;background:#222;color:#eee}
